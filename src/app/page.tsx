@@ -20,7 +20,7 @@ const etapes = [
 // « icone » contient le dessin (path SVG) affiché dans la carte.
 const avantages = [
   {
-    titre: "Livraison rapide",
+    titre: "Livraison rapide et Securise",
     texte: "Nous préparons votre commande sans attendre et la livrons au plus vite.",
     icone:
       "M2 6h12v11H2zM14 10h4l4 4v3h-8M5 19a2 2 0 1 0 4 0a2 2 0 1 0-4 0M15 19a2 2 0 1 0 4 0a2 2 0 1 0-4 0",
