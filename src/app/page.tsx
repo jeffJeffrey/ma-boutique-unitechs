@@ -12,7 +12,7 @@ const etapes = [
     texte: "Nous confirmons le prix avec vous, puis vous payez depuis votre téléphone.",
   },
   {
-    titre: "Recevez votre commande",
+    titre: "Recevez votre commande en moin de 24h",
     texte: "Nous préparons votre colis et vous tenons informé jusqu’à la livraison.",
   },
 ];
