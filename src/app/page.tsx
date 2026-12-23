@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 
 const etapes = [
   {
-    titre: "Écrivez-nous sur whatsApp",
+    titre: "Écrivez-nous",
     texte: "Dites-nous sur WhatsApp quel produit vous cherchez et dans quelle ville vous êtes.",
   },
   {
